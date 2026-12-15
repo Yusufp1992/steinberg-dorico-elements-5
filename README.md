@@ -75,3 +75,4 @@ Copy the expression map files from the Dorico Elements 4 preferences folder into
 Steinberg and Dorico are trademarks of Steinberg Media Technologies GmbH. Windows is a trademark of Microsoft Corporation. Feature availability and module counts vary by license tier; see the Steinberg product page for the current Dorico Elements 5 specification.
 
 <!-- m:dec1cd73f8 -->
+
